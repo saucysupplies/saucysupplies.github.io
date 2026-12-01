@@ -1,81 +1,85 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI App Launch Check | Saucy Supply Chain</title>
-<meta name="description" content="Fixed-price security testing for AI chatbots, agents and LLM apps: prompt injection, data leaks and tool misuse, with a clear fix list.">
+<title>Saucy Supply Chain · Application security testing</title>
+<meta name="description" content="Fixed-scope security testing for web applications, APIs and AI features. Plain-English reports within 48 hours.">
 <style>
-:root{--ink:#14171f;--mut:#5b6170;--line:#e3e5ea;--acc:#2f5bea;--dark:#0f1320}
-*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink)}
-.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
-header{background:var(--dark);color:#fff;padding:22px 0 70px}
-nav{display:flex;justify-content:space-between;align-items:center;font-size:14px}nav a{color:#c9cfdd;text-decoration:none;margin-left:18px}
-.brand{font-weight:700;letter-spacing:.02em}
-.hero{margin-top:60px;max-width:700px}.hero h1{font-size:42px;line-height:1.15;margin:0 0 16px}.hero p{font-size:19px;color:#c9cfdd;margin:0 0 26px}
-.btn{display:inline-block;background:var(--acc);color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:600;margin-right:10px}
-.btn.ghost{background:transparent;border:1px solid #4a5168}
-section{padding:60px 0;border-bottom:1px solid var(--line)}h2{font-size:28px;margin:0 0 8px}.lead{color:var(--mut);margin:0 0 30px;max-width:680px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.card{border:1px solid var(--line);border-radius:12px;padding:22px}.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--mut);font-size:15px}
-.price{font-size:30px;font-weight:700;margin:6px 0}.price span{font-size:14px;color:var(--mut);font-weight:400}
-.card ul{padding-left:18px;margin:10px 0 0;color:var(--mut);font-size:15px}
-.card.feat{border:2px solid var(--acc)}
-.steps{counter-reset:s;list-style:none;padding:0;margin:0}.steps li{counter-increment:s;padding:0 0 18px 48px;position:relative}
-.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:#eef2ff;color:var(--acc);font-weight:700;display:flex;align-items:center;justify-content:center}
-.free{background:#f6f7f9}
-footer{padding:30px 0;color:var(--mut);font-size:14px}
+:root{--ink:#1d1d1b;--mut:#5f5e5a;--line:#d9d6cf;--bg:#fbfaf7;--acc:#7a2e1f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line);padding:22px 0}
+nav{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;font:14px/1.4 -apple-system,"Helvetica Neue",Arial,sans-serif}
+nav .brand{font-weight:600;letter-spacing:.01em;color:var(--ink);text-decoration:none}
+nav a{color:var(--mut);text-decoration:none;margin-left:22px}nav a:hover{color:var(--ink)}
+.intro{padding:72px 24px 48px}
+h1{font-weight:400;font-size:38px;line-height:1.2;margin:0 0 22px;letter-spacing:-.005em}
+h2{font-weight:400;font-size:25px;margin:0 0 16px}
+h3{font:600 15px/1.4 -apple-system,"Helvetica Neue",Arial,sans-serif;margin:26px 0 4px}
+p{margin:0 0 16px}.mut{color:var(--mut)}
+section{padding:44px 0;border-top:1px solid var(--line)}
 a{color:var(--acc)}
+.label{font:600 12px/1 -apple-system,"Helvetica Neue",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:0 0 18px}
+table{width:100%;border-collapse:collapse;font-size:16px;margin:8px 0 18px}
+th,td{text-align:left;vertical-align:top;padding:12px 12px 12px 0;border-bottom:1px solid var(--line)}
+th{font:600 13px/1.4 -apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--mut)}
+td.p{white-space:nowrap;font-variant-numeric:tabular-nums}
+ol{padding-left:20px}ol li{margin-bottom:10px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font:13px/1.5 -apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--mut)}
+@media(max-width:560px){h1{font-size:30px}nav a{margin-left:14px}}
 </style></head><body>
-<header><div class="wrap">
-<nav><div class="brand">Saucy Supply Chain · Security</div><div><a href="#tests">What we test</a><a href="#pricing">Pricing</a><a href="sample-report.html">Sample report</a><a href="#contact">Contact</a></div></nav>
-<div class="hero">
-<h1>Find out how your AI app can be tricked, before your users do.</h1>
-<p>Fixed-price security checks for AI chatbots, agents and LLM-powered apps. Prompt injection, data leaks between users, and agents misusing their tools, with a fix list your developers can act on the same week.</p>
-<a class="btn" href="#contact">Get a free Surface Snapshot</a><a class="btn ghost" href="sample-report.html">See a sample report</a>
-</div></div></header>
+<header><div class="wrap"><nav><a class="brand" href="./">Saucy Supply Chain</a><div><a href="#scope">Scope</a><a href="#pricing">Pricing</a><a href="sample-report.html">Sample report</a><a href="#contact">Contact</a></div></nav></div></header>
 
-<section id="tests"><div class="wrap">
-<h2>What we test</h2><p class="lead">Mapped to the OWASP Top 10 for LLM Applications and the OWASP Top 10 for web apps. Every finding is confirmed by hand before it reaches your report.</p>
-<div class="grid">
-<div class="card"><h3>Prompt injection</h3><p>Direct attacks in chat, and hidden instructions inside files, web pages and emails your assistant reads.</p></div>
-<div class="card"><h3>Data leaks</h3><p>Can one user see another user's data, documents or chat history? Can the hidden system prompt or API keys be pulled out?</p></div>
-<div class="card"><h3>Agent and tool misuse</h3><p>Can your agent be talked into sending emails, issuing refunds, browsing internal URLs or running actions it shouldn't?</p></div>
-<div class="card"><h3>Cost abuse</h3><p>Missing rate limits that let one script run up your AI bill overnight.</p></div>
-<div class="card"><h3>The web app around it</h3><p>Access control between accounts, injection bugs, auth and security headers on the same scope.</p></div>
-<div class="card"><h3>Harmful or false answers</h3><p>Whether the assistant can be pushed into making up prices, policies or promises in your name.</p></div>
-</div></div></section>
-
-<section class="free"><div class="wrap">
-<h2>Start with a free Surface Snapshot</h2>
-<p class="lead">A one-page traffic-light summary of what anyone on the internet can already see about your app: email spoofing protection, TLS and security headers, keys accidentally left in public code, outdated components with known bugs, and how your assistant behaves for an ordinary user. Passive only. No scanning or attacks, and nothing runs until you say go.</p>
-<a class="btn" href="#contact">Request a snapshot</a>
-</div></section>
-
-<section id="pricing"><div class="wrap">
-<h2>Pricing</h2><p class="lead">Fixed scope, fixed price, 3 to 5 working days. 50% before the test window, 50% on delivery of the report. Every package includes one free re-test within 30 days.</p>
-<div class="grid">
-<div class="card"><h3>Starter</h3><div class="price">US$350</div><p>One chatbot or LLM feature without tools.</p><ul><li>Prompt injection and jailbreaks</li><li>System prompt and data leakage</li><li>Report + fix list + re-test</li></ul></div>
-<div class="card feat"><h3>Standard</h3><div class="price">US$900</div><p>An LLM app with tools or a document knowledge base, plus web app basics.</p><ul><li>Everything in Starter</li><li>Indirect injection via files and web</li><li>Cross-user data leaks, tool misuse</li><li>Access control and injection on the web app</li></ul></div>
-<div class="card"><h3>Agent</h3><div class="price">US$1,800</div><p>Multi-tool agents that act on email, browsers, payments or internal systems.</p><ul><li>Everything in Standard</li><li>Two test rounds</li><li>Walk-through call with your team</li></ul></div>
-<div class="card"><h3>Release re-tests</h3><div class="price">US$250<span>/month</span></div><p>Re-test every release so new features don't reopen old holes.</p></div>
+<div class="wrap intro">
+<p class="label">Application security testing</p>
+<h1>A security assessment should not cost thousands of dollars.</h1>
+<p>A typical penetration test is quoted at five figures, so most small teams skip it and launch anyway. We think basic assurance should be available to anyone shipping software, so we test one application for US$29.</p>
+<p>Most breaches of small products are not sophisticated. One user can read another user's records, a secret key ships in the front-end bundle, or an admin route is hidden from the menu but not protected on the server. Automated attack tools now look for exactly these issues, and they find them quickly.</p>
+<p>We run a fixed-scope assessment of one application, with your written permission, and send a report within 48 hours. Each finding comes with a suggested fix, including a prompt you can give your coding assistant.</p>
 </div>
-<p class="lead" style="margin-top:24px">Agencies building AI apps for clients: ask about partner pricing for pre-handover checks.</p>
+
+<section id="scope"><div class="wrap">
+<h2>What we look at</h2>
+<p class="mut">Coverage follows the OWASP Top 10 for web applications and the OWASP Top 10 for LLM applications. Every finding is reproduced by hand before it goes in the report.</p>
+<h3>Access control</h3><p>Whether one account can read or change another account's data, through the interface or by editing IDs in requests. On Supabase and Firebase projects this includes row-level security and storage rules.</p>
+<h3>Secrets and configuration</h3><p>Keys in client-side code or public repositories, permissive CORS, missing security headers, and services that should not be reachable from the internet.</p>
+<h3>Authentication and admin functions</h3><p>Server-side checks on admin routes and API endpoints, password reset behaviour, and rate limiting on sign-in.</p>
+<h3>Payments</h3><p>Whether prices, plans or credits can be altered from the browser, and whether payment webhooks verify their signatures.</p>
+<h3>AI features</h3><p>Direct and indirect prompt injection, leakage of system prompts or other users' data through retrieval, and agents that can be persuaded to take actions they should not.</p>
 </div></section>
 
 <section><div class="wrap">
-<h2>How we work, safely</h2>
-<ol class="steps">
-<li><b>Written permission first.</b> Nothing is tested until you sign a one-page scope: what's in, what's out, the test window, and which higher-risk tests you approve.</li>
-<li><b>Staging where possible.</b> We prefer a staging copy and two test accounts, so real customers and data are never touched.</li>
-<li><b>Controlled and logged.</b> Rate-limited, from one fixed IP address you can allowlist, with every request logged. You can stop the test at any time.</li>
-<li><b>Serious issues reported the same day.</b> If we find something critical, we stop and tell you straight away instead of waiting for the report.</li>
-<li><b>Your data stays yours.</b> Findings are shared only with you, test data is encrypted, and everything is deleted 30 days after the report.</li>
+<h2>Free surface review</h2>
+<p>Before any paid work we can send a one-page review of what is already visible from outside: TLS and header configuration, email spoofing protection, exposed files, and components with published vulnerabilities. It is passive. Nothing is sent to your application beyond ordinary page requests.</p>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+<h2>Pricing</h2>
+<table>
+<tr><th>Engagement</th><th>Scope</th><th>Price</th></tr>
+<tr><td>Standard assessment</td><td>One web application or API, two test accounts, all areas above. Includes a simple chatbot or AI feature. Report within 48 hours, one retest.</td><td class="p">US$29</td></tr>
+<tr><td>Agent assessment</td><td>AI agents with tools that act on email, payments, browsers or internal systems, plus the web application around them. Two test rounds.</td><td class="p">US$99</td></tr>
+<tr><td>Release retest</td><td>A retest of the agreed scope after a new release.</td><td class="p">US$19</td></tr>
+</table>
+<p class="mut">Agencies can ask about partner terms for pre-handover testing.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>How engagements run</h2>
+<ol>
+<li>You sign a one-page scope that sets out what is in and out of bounds, the test window, and any higher-risk tests you approve. Nothing is tested before this.</li>
+<li>We prefer a staging copy and two test accounts, so production data is not touched.</li>
+<li>Testing is rate-limited and logged, and you can stop it at any time.</li>
+<li>Anything critical is reported the same day rather than held for the report.</li>
+<li>Findings go only to you. Test data is deleted 30 days after delivery.</li>
 </ol>
-<p class="lead">We currently take clients outside Malaysia and Singapore.</p>
+<p class="mut">We work with clients outside Malaysia and Singapore. Malaysian clients are served through a licensed partner.</p>
 </div></section>
 
 <section id="contact"><div class="wrap">
-<h2>Get in touch</h2>
-<p class="lead">Tell us your app's URL and what your assistant can do, and we'll reply with a free Surface Snapshot offer or a draft scope within 2 working days.</p>
-<a class="btn" href="mailto:saucysupplychain@gmail.com?subject=AI%20App%20Launch%20Check">Email saucysupplychain@gmail.com</a>
+<h2>Contact</h2>
+<p>Send us the application's URL and a line about what it does. We reply within two working days with a draft scope or the free surface review.</p>
+<p><a href="mailto:saucysupplychain@gmail.com?subject=Security%20assessment">saucysupplychain@gmail.com</a></p>
 </div></section>
-<footer><div class="wrap">© Saucy Supply Chain · AI App Launch Check · <a href="sample-report.html">Sample report</a></div></footer>
+
+<footer><div class="wrap">Saucy Supply Chain · <a href="sample-report.html">Sample report</a></div></footer>
 </body></html>
